@@ -1,3 +1,5 @@
+
+
 # Theo Thumbnail Checker
 Based on this tweet: https://twitter.com/t3dotgg/status/1627051713810300928
 
@@ -9,7 +11,7 @@ If the hash is different it gets updated in Redis and a message is sent to a Dis
 ## Config
 - `UPSTASH_REDIS_REST_URL`
 - `UPSTASH_REDIS_REST_TOKEN`
-- `DISCORD_WEBHOOK_URL` = Discord channel to post to
+- `DISCORD_WEBHOOK_URL` = Discord webhook URL to post to
 
 ## Uses
 - Redis via Upstash
